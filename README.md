@@ -1,6 +1,6 @@
-# Systematic review of product–service system models (P3S4ALL): data
+# Systematic review of product-service system models (P3S4ALL): data
 
-Data of a systematic review of product–service system (PSS) models, carried out within the P3S4ALL project and reported following PRISMA 2020.
+Data of a systematic review of product-service system (PSS) models, carried out within the P3S4ALL project and reported following PRISMA 2020.
 
 The review searched Scopus and Web of Science on 25 September 2026 for journal articles and book chapters (2005–2025, English) that represent PSS elements explicitly. 142 of 2,456 records were included. The included studies were coded for several research questions, reported in separate papers.
 
@@ -19,7 +19,7 @@ Each paper folder has its own README and its own PRISMA 2020 checklist.
 
 Please cite the paper that uses the data:
 
-> Chiboub, A., Daclin, N., Alix, T., Zacharewicz, G. *A literature-derived class model for smart product–service systems: a systematic review of objects, attributes, and relationships.* Submitted to Advanced Engineering Informatics.
+> Chiboub, A., Daclin, N., Alix, T., Zacharewicz, G. *A literature-derived class model for smart product-service systems: a systematic review of objects, attributes, and relationships.* Submitted to Advanced Engineering Informatics.
 
 ## Funding
 

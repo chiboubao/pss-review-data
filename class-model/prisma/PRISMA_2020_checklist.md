@@ -1,6 +1,6 @@
 # PRISMA 2020 checklist
 
-Review: *A literature-derived class model for smart product–service systems: a systematic review of objects, attributes, and relationships*.
+Review: *A literature-derived class model for smart product-service systems: a systematic review of objects, attributes, and relationships*.
 
 Page numbers refer to the submitted manuscript (preprint, 64 pages). Checklist items from Page et al. (2021), BMJ 372:n71, doi:10.1136/bmj.n71.
 

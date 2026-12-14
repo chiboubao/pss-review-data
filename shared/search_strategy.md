@@ -5,7 +5,7 @@ Fields: title, abstract and keywords (Scopus TITLE-ABS-KEY; Web of Science Topic
 Limits: publication years 2005 to 2025; English; document types article and book chapter (conference papers excluded).
 
 A record is retrieved when it matches A AND (B1 OR B2):
-- A: the population (product–service systems);
+- A: the population (product-service systems);
 - B1: a representation or formalisation;
 - B2: the objects, attributes, relationships or structure of the system.
 

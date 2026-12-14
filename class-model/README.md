@@ -1,8 +1,8 @@
-# Class model of smart product–service systems (RQ1–RQ3)
+# Class model of smart product-service systems (RQ1–RQ3)
 
 This folder holds the data of the paper:
 
-> Chiboub, A., Daclin, N., Alix, T., Zacharewicz, G. *A literature-derived class model for smart product–service systems: a systematic review of objects, attributes, and relationships.* Submitted to Advanced Engineering Informatics.
+> Chiboub, A., Daclin, N., Alix, T., Zacharewicz, G. *A literature-derived class model for smart product-service systems: a systematic review of objects, attributes, and relationships.* Submitted to Advanced Engineering Informatics.
 
 The review follows PRISMA 2020. It includes 142 reports found in Scopus and Web of Science (search of 25 September 2026). From each report, it extracts the objects, attributes and relationships of the model that the report proposes or uses. These are mapped to a common vocabulary, built in eleven iterations of Nickerson's taxonomy development method. The final vocabulary (version 2.9) has 38 classes, 269 attributes, 28 relationship types and 1,080 class-level relationships.
 
