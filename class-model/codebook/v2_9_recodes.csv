@@ -1,0 +1,24 @@
+row,round,v2.8 code,v2.9 code,note
+V0329-A01,R5,K11.a22 service quality level (scalar),K11.a27 service level (ordinal),"offered level (service level index m: basic, advanced)"
+V0766-A07,R9,K28.a02 activity type,K28.a05 blueprint area,customer / front-end / back-end / support
+V0718-A07,R8,K28.a05 activity area type,"split: K28.a05 blueprint area {customer} + K28.a02 activity type {product production, product use, functional service, non-functional service}",row mixes both axes
+V0155 pair price,pilot,K01.a10 pair price,condition of the PAIRING_VALUE relation (rule v3.7),"price of a product-module + service-module pair, fixed at zero"
+V0155 price alternatives,pilot,K08.a10 price alternatives,dropped: value domain of K08.a09 price,set of candidate prices
+V0021 state,pilot,K09.a04 state,K08.a12 state (state machine),Product state
+V1024 state,pilot,K09.a04 state,K08.a12 state (state machine),Product state
+V1188 PSS component state,Reviewer 2,K09.a04 state,K08.a12 state (state machine),initial / final
+V1406 status,R3,K09.a04 state,K08.a12 state (state machine),healthy / abnormal / break-down
+V0774-A07,R8,K09.a04 state,K08.a12 state (state machine),running / breakdown / idle
+V0691-A03,R9,K09.a04 state,K08.a12 state (state machine),part working statuses
+V0486-A12,R9,K08.a12 state,K28.a22 state,"activity states: not ready, ready to go, in progress, finished, error"
+V0691-A09,R9,K08.a12 state,K28.a22 state,service activity node off / on
+V1047-A04,R5,NEW:process state (waiting),K28.a22 state,timed state of the sub-service model
+V0691-A12,R9,K08.a12 state,K33.a08 state,personnel resources idle / busy
+V0021 operator state,pilot,K34.a04 state,K33.a08 state (Operator inherits),operator state
+V0760 capacity,pilot,K21.a01 capacity,"K21.a01 availability (renamed, same id)",workshop can take the load
+V1406 current availability,R3,NEW:availability (waiting),K21.a01 availability,available at the expected service time or not
+V0984-A04,R7,NEW:function kind (waiting),"NEW:function domain (waiting, single source)",interaction / adaptation / technical
+V0532-A03,R9,NEW:function kind (waiting),"NEW:function role (waiting, single source)",support / requirements fulfilment / knowledge feedback
+V0718-A02,R8,NEW:function kind (waiting),dropped: carrier given by REALISATION,product function / functional service / non-functional service
+V0565 f_Type,R4,NEW:function type (waiting),dropped: notation element types (meta-model rule),"f_Funv, f_Motv, f_Actv"
+V1327 cost property CO,R3,K28.a06 cost (scalar),to recheck at the final consolidation,"categorical {NC, CC, MC} on a scalar code"
