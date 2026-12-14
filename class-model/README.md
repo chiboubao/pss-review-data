@@ -12,7 +12,7 @@ The review follows PRISMA 2020. It includes 142 reports found in Scopus and Web 
 |---|---|
 | `codebook/CODEBOOK_v2_9.md` | Codebook of the class model, version 2.9: classes with definitions, attributes with value types and number of supporting papers, relation types, class-level relations, coding rules and the decisions taken in each round. |
 | `codebook/v2_9_recodes.csv` | Rows recoded by the final uniqueness check (version 2.8 to version 2.9). |
-| `data/Supplementary_material_S1.xlsx` | The class model (classes, attributes, class-level relationships) with the number of supporting papers, and the 142 included studies with their representation types and quality appraisal (criteria Q1 to Q7). Same file as Supplementary material S1 of the paper. |
+| `data/Supplementary_material_S1.xlsx` | The class model (classes with their origin, attributes, class-level relationships) with the number of supporting papers, and the 142 included studies with their representation types and quality appraisal (criteria Q1 to Q7). Same file as Supplementary material S1 of the paper. |
 | `data/extraction/Round_1_pilot.xlsx` … `Round_9.xlsx` | Extraction data of the nine extraction rounds (pilot of 10 reports, then 10, 10, 10, 20, 20, 20, 20 and 22 reports). Sheets: Studies, Objects, Attributes, Relations. |
 | `prisma/PRISMA_2020_checklist.md` and `.pdf` | Completed PRISMA 2020 checklist with the location of each item in the manuscript. |
 
